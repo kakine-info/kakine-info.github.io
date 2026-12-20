@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KAKINE'S INFORMATION | 漫画家ポートフォリオ</title>
+<meta name="description" content="漫画家カキネの実績とイラスト集。お仕事のご相談はこちらから。">
+<meta property="og:title" content="KAKINE'S INFORMATION | 漫画家ポートフォリオ">
+<meta property="og:description" content="漫画家カキネの実績とイラスト集。">
+<meta property="og:image" content="images/hatsukoi.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&family=Zen+Old+Mincho:wght@500;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbfaf8;--ink:#1f1e22;--sub:#7a7780;--accent:#b8697c;--line:#e4e0da;--card:transparent;--serif:"Cormorant Garamond","Zen Old Mincho",serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Maru Gothic",system-ui,sans-serif;line-height:1.95;letter-spacing:.02em}
+a{color:var(--accent)}
+header{position:sticky;top:0;z-index:10;background:rgba(251,250,248,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{max-width:1080px;margin:0 auto;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+nav .logo{font-family:var(--serif);font-weight:600;font-size:1.15rem;letter-spacing:.18em;text-decoration:none;color:var(--ink)}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:.82rem;letter-spacing:.12em}
+nav ul a{text-decoration:none;color:var(--sub);padding-bottom:3px;border-bottom:1px solid transparent;transition:.2s}
+nav ul a:hover{color:var(--ink);border-bottom-color:var(--accent)}
+section{max-width:1080px;margin:0 auto;padding:104px 24px 24px}
+h2{font-family:"Zen Old Mincho",serif;font-weight:500;font-size:1.7rem;margin:0 0 14px;letter-spacing:.14em}
+h2 small{display:block;font-family:var(--serif);font-size:.95rem;color:var(--accent);letter-spacing:.34em;font-weight:500;margin-bottom:6px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:72px;align-items:center;padding-top:88px}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.8rem,7.5vw,4.6rem);line-height:1.15;margin:0 0 22px;letter-spacing:.2em}
+.hero h1::after{content:"";display:block;width:56px;height:1px;background:var(--accent);margin-top:22px}
+.hero p{color:var(--sub);margin:0 0 30px;font-size:.95rem}
+.hero img{width:100%;display:block;border:1px solid var(--line);outline:1px solid var(--line);outline-offset:10px}
+.btn{display:inline-block;padding:13px 32px;background:var(--ink);color:#fff;text-decoration:none;font-weight:500;font-size:.88rem;letter-spacing:.16em;border:1px solid var(--ink);cursor:pointer;font-family:inherit;transition:.2s}
+.btn:hover{background:var(--accent);border-color:var(--accent)}
+.btn.ghost{background:transparent;color:var(--ink);margin-left:10px}
+.btn.ghost:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.lead{color:var(--sub);margin:0 0 40px;font-size:.95rem}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:30px 24px;align-items:start}
+.gallery button{display:block;width:100%;margin:0;padding:0;border:0;background:none;cursor:zoom-in;font:inherit;text-align:left}
+.gallery .cap .cr{display:block;margin-top:2px;font-size:.7rem;letter-spacing:.03em;opacity:.85}
+.gallery .cap{display:block;margin-top:9px;font-size:.78rem;line-height:1.55;letter-spacing:.04em;color:var(--sub)}
+.gallery img{width:100%;display:block;border:1px solid var(--line);transition:opacity .25s}
+.gallery button:hover img{opacity:.82}
+.gallery.doodles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:640px}
+.gallery.doodles button{margin:0}
+.gallery.doodles img{aspect-ratio:3/4;object-fit:cover}
+@media(max-width:520px){.gallery.doodles{grid-template-columns:repeat(2,1fr)}}
+h4.sub{font-size:.82rem;font-weight:500;letter-spacing:.2em;margin:26px 0 8px;color:var(--sub)}
+h3.cat{font-family:var(--serif);font-weight:600;font-size:1.5rem;letter-spacing:.14em;margin:56px 0 14px;padding:0 0 10px;border-bottom:1px solid var(--ink)}
+table{width:100%;border-collapse:collapse;background:transparent}
+th,td{padding:14px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;font-size:.93rem}
+th{font-weight:500;font-size:.72rem;letter-spacing:.2em;color:var(--sub);border-bottom:1px solid var(--sub)}
+td.y{white-space:nowrap;font-family:var(--serif);font-size:1.05rem;font-weight:600;color:var(--accent);letter-spacing:.08em}
+tr:last-child td{border-bottom:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0;border-top:1px solid var(--ink)}
+.card{background:transparent;padding:28px 28px 28px 0}
+.card+.card{padding-left:28px;border-left:1px solid var(--line)}
+.card h3{margin:0 0 10px;font-family:"Zen Old Mincho",serif;font-weight:500;font-size:1.08rem;letter-spacing:.1em}
+.card p{margin:0;color:var(--sub);font-size:.9rem}
+.note{font-size:.8rem;color:var(--sub);margin-top:18px}
+.contact{text-align:center;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:56px 20px;margin-top:8px}
+footer{text-align:center;color:var(--sub);font-size:.72rem;letter-spacing:.12em;padding:72px 20px 48px}
+#lb{position:fixed;inset:0;background:rgba(251,250,248,.96);display:none;align-items:center;justify-content:center;z-index:50;padding:24px;cursor:zoom-out}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:100%}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:40px;padding-top:56px}nav{flex-direction:column;align-items:flex-start;gap:6px;padding:12px 20px}nav ul{gap:16px;font-size:.75rem;letter-spacing:.06em;white-space:nowrap}nav .logo{font-size:.95rem;letter-spacing:.1em;white-space:nowrap}.btn.ghost{margin:10px 0 0}.hero img{max-width:360px;margin:0 auto;outline-offset:8px}section{padding-top:72px}th:nth-child(4),td:nth-child(4){display:none}.card{padding:22px 0}.card+.card{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+</style>
+<meta name="robots" content="noai, noimageai">
+</head>
+<body>
+<header><nav>
+  <a class="logo" href="#top">KAKINE'S INFORMATION</a>
+  <ul><li><a href="#works">刊行書籍</a></li><li><a href="#gallery">イラスト</a></li><li><a href="#about">お仕事について</a></li><li><a href="#contact">ご連絡</a></li></ul>
+</nav></header>
+
+<section id="top" class="hero">
+  <div>
+    <h1>カキネ</h1>
+    <p>漫画家。恋愛・ラブコメを中心に、商業出版で単行本やカバーイラスト・挿絵を手がけてきました。現在は主にコミカライズや原作付き企画のご相談をお待ちしています。</p>
+    <a class="btn" href="#contact">お仕事のご相談</a><a class="btn ghost" href="#works">刊行書籍を見る</a>
+  </div>
+  <img src="images/hatsukoi.jpg" alt="初恋ゲームセット カバーイラスト">
+</section>
+
+<section id="works">
+  <h2><small>WORKS</small>刊行書籍</h2>
+  <p class="lead">商業出版で刊行された書籍の一覧です(ジャンル別・新しい順)。</p>
+  <h3 class="cat">BL</h3>
+  <h4 class="sub">漫画(コミックス)</h4>
+  <table><thead><tr><th>刊行・配信</th><th>書名</th><th>出版社・レーベル</th><th>備考</th></tr></thead><tbody>
+      <tr><td class="y">2026</td><td>アイとトワ</td><td>集英社 君恋コミックスDIGITAL</td><td>全1巻</td></tr>
+      <tr><td class="y">2025</td><td>キャラメルビターなデイズ</td><td>集英社 君恋コミックスDIGITAL</td><td>全1巻</td></tr>
+      <tr><td class="y">2024</td><td>シトラスミントなデイズ</td><td>集英社 君恋コミックスDIGITAL</td><td>全1巻</td></tr>
+      <tr><td class="y">2022–2023</td><td>ストロベリーなデイズ</td><td>集英社 ガールズコミックス</td><td>全2巻</td></tr>
+      <tr><td class="y">2022</td><td>カセイフズ</td><td>リブレ ビーボーイコミックスDX</td><td>全1巻</td></tr>
+      <tr><td class="y">2021</td><td>アゲイン アンド アゲイン</td><td>海王社 GUSH COMICS</td><td>全1巻</td></tr>
+      <tr><td class="y">2020</td><td>初恋ゲームセット</td><td>集英社 ガールズコミックス</td><td>全1巻</td></tr>
+      <tr><td class="y">2018–2020</td><td>恋チン!</td><td>リブレ ビーボーイコミックスDX</td><td>全2巻</td></tr>
+      <tr><td class="y">2019</td><td>ロミオの純心</td><td>海王社 GUSH COMICS</td><td>全1巻</td></tr>
+      <tr><td class="y">2019</td><td>黒瀬、折り入って相談が</td><td>コアマガジン drapコミックスDX</td><td>全1巻</td></tr>
+      <tr><td class="y">2017</td><td>誘惑のメソッド</td><td>コアマガジン drapコミックスDX</td><td>全1巻</td></tr>
+      <tr><td class="y">2017</td><td>ソフレ部下!</td><td>リブレ ビーボーイコミックスDX</td><td>全1巻</td></tr>
+      <tr><td class="y">2016</td><td>ラブ&テイク</td><td>コアマガジン drapコミックス</td><td>全1巻</td></tr>
+      <tr><td class="y">2016</td><td>ラブストン</td><td>新書館 ディアプラス・コミックス</td><td>全1巻</td></tr>
+      <tr><td class="y">2015</td><td>愛のびんぞこ。</td><td>新書館 ディアプラス・コミックス</td><td>全1巻</td></tr>
+      <tr><td class="y">2014</td><td>むきだしの恋</td><td>コアマガジン drapコミックス</td><td>全1巻</td></tr>
+      <tr><td class="y">2014</td><td>片っ端からぜんぶ恋</td><td>リブレ スーパービーボーイコミックスDX</td><td>全1巻</td></tr>
+      <tr><td class="y">2013</td><td>ハツこい</td><td>新書館 ディアプラス・コミックス</td><td>全1巻</td></tr>
+      <tr><td class="y">2013</td><td>エンド・ラブ</td><td>コアマガジン drapコミックス</td><td>全1巻</td></tr>
+      <tr><td class="y">2012</td><td>くちづけは虹の上で</td><td>新書館 ディアプラス・コミックス</td><td>全1巻</td></tr>
+      <tr><td class="y">2011</td><td>スポットライト・ラヴァー</td><td>新書館 ディアプラス・コミックス</td><td>全1巻</td></tr>
+      <tr><td class="y">2011</td><td>まなざしの早鐘</td><td>新書館 ディアプラス・コミックス</td><td>全1巻</td></tr>
+    </tbody></table>
+  <h4 class="sub">小説の挿絵・装画</h4>
+  <table><thead><tr><th>刊行・配信</th><th>書名</th><th>出版社・レーベル</th><th>備考</th></tr></thead><tbody>
+      <tr><td class="y">2020</td><td>夕暮れブロッサム</td><td>集英社 コバルト文庫</td><td>小説挿絵(著:柄十はるか)</td></tr>
+      <tr><td class="y">2013</td><td>恋の押し出し</td><td>新書館 ディアプラス文庫</td><td>小説挿絵(著:久我有加)</td></tr>
+      <tr><td class="y">2012</td><td>桜淫</td><td>コミックハウス</td><td>小説挿絵(著:姫野百合)</td></tr>
+      <tr><td class="y">2011</td><td>夢じゃないみたい</td><td>新書館 ディアプラス文庫</td><td>小説挿絵(著:渡海奈穂)</td></tr>
+    </tbody></table>
+  <h3 class="cat">TL・乙女系</h3>
+  <h4 class="sub">小説の挿絵・装画</h4>
+  <table><thead><tr><th>刊行・配信</th><th>書名</th><th>出版社・レーベル</th><th>備考</th></tr></thead><tbody>
+      <tr><td class="y">2026</td><td>うちの夫が元偽宦官で、異国の後宮で秘密の新婚生活しちゃってます</td><td>集英社 シフォン文庫</td><td>小説挿絵(著:葉月エリカ)</td></tr>
+      <tr><td class="y">2021</td><td>巫女の初恋は異国の彼方より</td><td>集英社 シフォン文庫</td><td>小説挿絵(著:あまおう紅)</td></tr>
+      <tr><td class="y">2017</td><td>マリッジスイッチ ~はつ恋の食べごろ~</td><td>集英社 シフォン文庫</td><td>小説挿絵(著:琴見れい)</td></tr>
+      <tr><td class="y">2017</td><td>公子さまの甘い手ほどき 翻訳はベッドの中で</td><td>集英社 シフォン文庫</td><td>小説挿絵(著:依田ザクロ)</td></tr>
+      <tr><td class="y">2016</td><td>大富豪のお仕置き愛</td><td>集英社 シフォン文庫</td><td>小説挿絵(著:水島忍)</td></tr>
+      <tr><td class="y">2014</td><td>満月に秘める巫女の初恋 女神は闇夜の淫儀を好みて</td><td>集英社 シフォン文庫</td><td>小説挿絵(著:あまおう紅)</td></tr>
+      <tr><td class="y">2012</td><td>巫女は初恋にまどう 王に捧げる夜の蜜戯</td><td>集英社 シフォン文庫</td><td>小説挿絵(著:あまおう紅)</td></tr>
+    </tbody></table>
+  <h3 class="cat">その他一般</h3>
+  <h4 class="sub">小説の挿絵・装画</h4>
+  <table><thead><tr><th>刊行・配信</th><th>書名</th><th>出版社・レーベル</th><th>備考</th></tr></thead><tbody>
+      <tr><td class="y">2018</td><td>長崎・眼鏡橋の骨董店 店主は古き物たちの声を聞く</td><td>集英社 オレンジ文庫</td><td>装画(著:日高砂羽)</td></tr>
+      <tr><td class="y">2014</td><td>世界螺旋 -佐能探偵事務所の業務日記-</td><td>集英社 コバルト文庫</td><td>カバーイラスト(著:梨沙)</td></tr>
+    </tbody></table>
+  <p class="note">男性同士の恋愛を描く作品、成人向けの作品を含みます。</p>
+</section>
+
+<section id="gallery">
+  <h2><small>GALLERY</small>イラスト</h2>
+  <p class="lead">カバー・扉絵などのカラーイラストです(全年齢向けのもの)。クリックで拡大します。</p>
+  <h3 class="cat">BL</h3>
+  <div class="gallery">
+    <button data-full="images/blcover1.jpg"><img loading="lazy" src="images/blcover1_s.jpg" alt="アイとトワ / 2026"><span class="cap">アイとトワ / 2026<span class="cr">© カキネ／集英社</span></span></button>
+    <button data-full="images/caramel.jpg"><img loading="lazy" src="images/caramel_s.jpg" alt="キャラメルビターなデイズ / 2025"><span class="cap">キャラメルビターなデイズ / 2025<span class="cr">© カキネ／集英社</span></span></button>
+    <button data-full="images/citrus.jpg"><img loading="lazy" src="images/citrus_s.jpg" alt="シトラスミントなデイズ / 2024"><span class="cap">シトラスミントなデイズ / 2024<span class="cr">© カキネ／集英社</span></span></button>
+    <button data-full="images/kimikoi2023.jpg"><img loading="lazy" src="images/kimikoi2023_s.jpg" alt="君恋 表紙 / 2023"><span class="cap">君恋 表紙 / 2023<span class="cr">© カキネ／集英社</span></span></button>
+    <button data-full="images/vol2.jpg"><img loading="lazy" src="images/vol2_s.jpg" alt="ストロベリーなデイズ 2巻 / 2023"><span class="cap">ストロベリーなデイズ 2巻 / 2023<span class="cr">© カキネ／集英社</span></span></button>
+    <button data-full="images/vol2b.jpg"><img loading="lazy" src="images/vol2b_s.jpg" alt="ストロベリーなデイズ 2巻 / 2023"><span class="cap">ストロベリーなデイズ 2巻 / 2023<span class="cr">© カキネ／集英社</span></span></button>
+    <button data-full="images/blcover2.jpg"><img loading="lazy" src="images/blcover2_s.jpg" alt="ストロベリーなデイズ 1巻 / 2022"><span class="cap">ストロベリーなデイズ 1巻 / 2022<span class="cr">© カキネ／集英社</span></span></button>
+    <button data-full="images/blcover2b.jpg"><img loading="lazy" src="images/blcover2b_s.jpg" alt="ストロベリーなデイズ 1巻 / 2022"><span class="cap">ストロベリーなデイズ 1巻 / 2022<span class="cr">© カキネ／集英社</span></span></button>
+    <button data-full="images/kasei.jpg"><img loading="lazy" src="images/kasei_s.jpg" alt="カセイフズ / 2022"><span class="cap">カセイフズ / 2022<span class="cr">© カキネ／Libre</span></span></button>
+    <button data-full="images/again.jpg"><img loading="lazy" src="images/again_s.jpg" alt="アゲイン アンド アゲイン / 2021"><span class="cap">アゲイン アンド アゲイン / 2021<span class="cr">© カキネ／海王社</span></span></button>
+    <button data-full="images/hatsukoi.jpg"><img loading="lazy" src="images/hatsukoi_s.jpg" alt="初恋ゲームセット / 2020"><span class="cap">初恋ゲームセット / 2020<span class="cr">© カキネ／集英社</span></span></button>
+    <button data-full="images/renchin2.jpg"><img loading="lazy" src="images/renchin2_s.jpg" alt="恋チン! 2巻 / 2020"><span class="cap">恋チン! 2巻 / 2020<span class="cr">© カキネ／Libre</span></span></button>
+    <button data-full="images/koimachi1.jpg"><img loading="lazy" src="images/koimachi1_s.jpg" alt="恋待ちスプリング 前編 / 2020"><span class="cap">恋待ちスプリング 前編 / 2020<span class="cr">© カキネ／集英社</span></span></button>
+    <button data-full="images/koimachi2.jpg"><img loading="lazy" src="images/koimachi2_s.jpg" alt="恋待ちスプリング 後編 / 2020"><span class="cap">恋待ちスプリング 後編 / 2020<span class="cr">© カキネ／集英社</span></span></button>
+    <button data-full="images/kurose.jpg"><img loading="lazy" src="images/kurose_s.jpg" alt="黒瀬、折り入って相談が / 2019"><span class="cap">黒瀬、折り入って相談が / 2019<span class="cr">© カキネ／コアマガジン</span></span></button>
+    <button data-full="images/romeo.jpg"><img loading="lazy" src="images/romeo_s.jpg" alt="ロミオの純心 / 2019"><span class="cap">ロミオの純心 / 2019<span class="cr">© カキネ／海王社</span></span></button>
+    <button data-full="images/renchinc.jpg"><img loading="lazy" src="images/renchinc_s.jpg" alt="恋チン! 1巻 / 2018"><span class="cap">恋チン! 1巻 / 2018<span class="cr">© カキネ／Libre</span></span></button>
+    <button data-full="images/yuuwaku.jpg"><img loading="lazy" src="images/yuuwaku_s.jpg" alt="誘惑のメソッド / 2017"><span class="cap">誘惑のメソッド / 2017<span class="cr">© カキネ／コアマガジン</span></span></button>
+  </div>
+  <h4 class="sub">DOODLES</h4>
+  <div class="gallery doodles">
+    <button data-full="images/climb1.jpg"><img loading="lazy" src="images/climb1_s.jpg" alt="DOODLES イラスト 日の丸を背に"></button>
+    <button data-full="images/climb2.jpg"><img loading="lazy" src="images/climb2_s.jpg" alt="DOODLES イラスト 暑がりと寒がり"></button>
+    <button data-full="images/manga1.jpg"><img loading="lazy" src="images/manga1_s.jpg" alt="DOODLES 漫画 1ページ目"></button>
+    <button data-full="images/manga2.jpg"><img loading="lazy" src="images/manga2_s.jpg" alt="DOODLES 漫画 2ページ目"></button>
+    <button data-full="images/doodle1.jpg"><img loading="lazy" src="images/doodle1_s.jpg" alt="DOODLES イラスト"></button>
+    <button data-full="images/doodle2.jpg"><img loading="lazy" src="images/doodle2_s.jpg" alt="DOODLES イラスト"></button>
+  </div>
+  <h3 class="cat">TL・乙女系</h3>
+  <div class="gallery">
+    <button data-full="images/chiffon2026.jpg"><img loading="lazy" src="images/chiffon2026_s.jpg" alt="うちの夫が元偽宦官で、異国の後宮で秘密の新婚生活しちゃってます / 2026"><span class="cap">うちの夫が元偽宦官で、異国の後宮で秘密の新婚生活しちゃってます / 2026<span class="cr">© 葉月エリカ・カキネ／集英社</span></span></button>
+    <button data-full="images/miko.jpg"><img loading="lazy" src="images/miko_s.jpg" alt="巫女の初恋は異国の彼方より / 2021"><span class="cap">巫女の初恋は異国の彼方より / 2021<span class="cr">© あまおう紅・カキネ／集英社</span></span></button>
+    <button data-full="images/tl2017a.jpg"><img loading="lazy" src="images/tl2017a_s.jpg" alt="マリッジスイッチ ~はつ恋の食べごろ~ / 2017"><span class="cap">マリッジスイッチ ~はつ恋の食べごろ~ / 2017<span class="cr">© 琴見れい・カキネ／集英社</span></span></button>
+    <button data-full="images/tl2017b.jpg"><img loading="lazy" src="images/tl2017b_s.jpg" alt="公子さまの甘い手ほどき 翻訳はベッドの中で / 2017"><span class="cap">公子さまの甘い手ほどき 翻訳はベッドの中で / 2017<span class="cr">© 依田ザクロ・カキネ／集英社</span></span></button>
+    <button data-full="images/tl2016.jpg"><img loading="lazy" src="images/tl2016_s.jpg" alt="大富豪のお仕置き愛 / 2016"><span class="cap">大富豪のお仕置き愛 / 2016<span class="cr">© 水島忍・カキネ／集英社</span></span></button>
+    <button data-full="images/tl2014.jpg"><img loading="lazy" src="images/tl2014_s.jpg" alt="満月に秘める巫女の初恋 / 2014"><span class="cap">満月に秘める巫女の初恋 / 2014<span class="cr">© あまおう紅・カキネ／集英社</span></span></button>
+    <button data-full="images/tl2012.jpg"><img loading="lazy" src="images/tl2012_s.jpg" alt="巫女は初恋にまどう / 2012"><span class="cap">巫女は初恋にまどう / 2012<span class="cr">© あまおう紅・カキネ／集英社</span></span></button>
+  </div>
+  <p class="note">掲載している作品・画像の著作権は、カキネ、原作者、各出版社などそれぞれの権利者に帰属します。無断での転載・転用はご遠慮ください。</p>
+</section>
+
+<section id="about">
+  <h2><small>ABOUT</small>お仕事について</h2>
+  <p class="lead">BL・TL(乙女系)のコミカライズや原作付き企画の連載/読み切り等のご相談をお受けしています。まずはお気軽にお声がけください。</p>
+  <div class="cards">
+    <div class="card"><h3>得意なこと</h3><p>ラブコメや少女漫画テイストの恋愛ものが得意です。</p></div>
+    <div class="card"><h3>成人向けもご相談ください</h3><p>成人向け作品の対応もできます。表現の範囲などは、事前にお気軽にご相談ください。</p></div>
+    <div class="card"><h3>それ以外も、まずはご相談を</h3><p>恋愛もの以外でも一般向けの作品や、お力になれそうな企画がありましたら、ぜひお声掛けください。</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2><small>CONTACT</small>ご連絡</h2>
+  <div class="contact">
+    <p>お仕事のご依頼・ご相談は、下のボタンからお送りください。</p>
+    <a class="btn" href="mailto:kakine610@gmail.com?subject=%E3%81%8A%E4%BB%95%E4%BA%8B%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87">メールで連絡する</a>
+    <p class="note">ご連絡は一通ずつ大切に拝見し順にお返事いたします。</p>
+  </div>
+</section>
+
+<footer>© カキネ — 掲載作品・画像の無断転載を禁じます</footer>
+
+<div id="lb"><img alt=""></div>
+<script>
+const lb=document.getElementById('lb'),im=lb.querySelector('img');
+document.querySelectorAll('.gallery button').forEach(b=>b.addEventListener('click',()=>{im.src=b.dataset.full;lb.classList.add('on')}));
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+</script>
+</body>
+</html>
